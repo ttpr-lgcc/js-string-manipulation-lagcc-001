@@ -2,6 +2,28 @@
 languages: javascript
 tags: strings, methods
 ---
+# README by Sinem Kilicdere Moschos
+
+String Manipulation Encoder & Decoder
+This project is a fun practice in manipulating strings with JavaScript. It includes two main parts:
+
+Encoder: Takes a normal sentence and scrambles it by swapping certain letters with numbers, replacing spaces with $ signs, and then reversing the whole string.
+
+Decoder: Takes the scrambled string and reverses those steps to get back the original sentence exactly as it was.
+
+How it works
+The encoder changes some letters to numbers (like a to 4, e to 3, etc.), replaces spaces with $, and then reverses the string.
+
+The decoder flips the string back, changes $ back to spaces, and swaps the numbers back to their original letters.
+
+The encoder and decoder keep uppercase letters untouched so the original capitalization stays the same.
+
+How to run
+Clone the repo.
+
+Run npm install to get the testing tools.
+
+Run npm run answer to run the tests and see if everything works correctly.
 
 # String Manipulation
 
